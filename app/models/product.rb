@@ -3,7 +3,7 @@ class UrlValidator < ActiveModel::EachValidator
 
   def validate_each(record, attribute, value)
     unless value =~ ExtensionValidationRegex
-      record.errors.add(attribute, options[:message] || 'must be a URL for GIF, JPG, JPEG, or PNG image.')
+      record.errors.add(attribute, options[:message] || "must be a URL for GIF, JPG, JPEG, or PNG image.")
     end
   end
 end
@@ -11,7 +11,7 @@ end
 class PriceValidator < ActiveModel::Validator
   def validate(record)
     unless record.price > record.discount_price
-      record.errors.add :price, (options[:message] || 'price less than discount price.')
+      record.errors.add :price, (options[:message] || "price less than discount price.")
     end
   end
 end
