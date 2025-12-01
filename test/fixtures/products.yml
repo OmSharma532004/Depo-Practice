@@ -2,9 +2,11 @@
 
 one:
   title: "The Great Book"
-  description: MyText
+  description: "An amazing book for learning and inspiration."
   image_url: "logo.png"
   price: 9.99
+  discount_price: 5.0
+  permalink: "the-great-book"
 
 ruby:
   title: "Programming Ruby 1.9"
@@ -13,4 +15,14 @@ ruby:
     language out there. If you need to get working programs
     delivered fast, you should add Ruby to your toolbox.
   price: 49.50
+  discount_price: 40.0
   image_url: "logo.png"
+  permalink: "programming-ruby-1-9"
+
+two:
+  title: "Another Product Two"
+  description: "Another product description for testing purposes."
+  price: 29.99
+  discount_price: 15.0
+  image_url: "mary.png"
+  permalink: "another-product-two"
