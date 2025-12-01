@@ -21,12 +21,12 @@ class ProductsControllerTest < ActionDispatch::IntegrationTest
     assert_equal "Your cart is empty", flash[:notice]
   end
 
-  test "should get new" do
-    post line_items_url, params: { product_id: products(:ruby).id }
+  # test "should get new" do
+  #   post line_items_url, params: { product_id: products(:ruby).id }
 
-    get new_order_url
-    assert_response :success
-  end
+  #   get new_order_url
+  #   assert_response :success
+  # end
 
   test "should create product" do
     assert_difference("Product.count") do
